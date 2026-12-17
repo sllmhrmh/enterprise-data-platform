@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Local datasets
+data/raw/
+data/quarantine/
+
+# Pipeline logs
+pipeline.log
+
+# Operating system
+.DS_Store

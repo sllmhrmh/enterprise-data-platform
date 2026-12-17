@@ -1,0 +1,5 @@
+metric,value
+total_records,30.0
+valid_records,18.0
+invalid_records,12.0
+data_quality_rate,60.0
